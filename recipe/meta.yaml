@@ -3,7 +3,7 @@
 
 package:
   name: r-contrast
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4541acae0f18906c960141b6aafa3eaaa2451efdf7a50952cd83ebf7ab6cefcc
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
